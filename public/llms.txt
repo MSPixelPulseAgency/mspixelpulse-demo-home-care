@@ -4,13 +4,13 @@
 
 ## Primary pages
 
-- [Home](https://serenityhomecare.vercel.app/)
-- [About](https://serenityhomecare.vercel.app/about)
-- [Services](https://serenityhomecare.vercel.app/services)
-- [Service areas](https://serenityhomecare.vercel.app/service-areas)
-- [Resources](https://serenityhomecare.vercel.app/resources)
-- [Request care](https://serenityhomecare.vercel.app/request-care)
-- [Contact](https://serenityhomecare.vercel.app/contact)
+- [Home](https://homecare.mspixelpulse.com/)
+- [About](https://homecare.mspixelpulse.com/about)
+- [Services](https://homecare.mspixelpulse.com/services)
+- [Service areas](https://homecare.mspixelpulse.com/service-areas)
+- [Resources](https://homecare.mspixelpulse.com/resources)
+- [Request care](https://homecare.mspixelpulse.com/request-care)
+- [Contact](https://homecare.mspixelpulse.com/contact)
 
 ## Content guidance
 
