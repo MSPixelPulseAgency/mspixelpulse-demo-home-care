@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://serenityhomecare.vercel.app/sitemap.xml

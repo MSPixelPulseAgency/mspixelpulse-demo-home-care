@@ -2,7 +2,7 @@
 
 A premium, responsive home care / senior care website built by MSPixelPulse as a portfolio and sales demonstration. The experience is intentionally warm, editorial and senior-friendly, with original brand assets, a configurable content model, non-medical service language and conversion-focused forms.
 
-**Production:** https://serenityhomecare.vercel.app
+**Production:** https://homecare.mspixelpulse.com
 
 **Repository:** https://github.com/MSPixelPulseAgency/mspixelpulse-demo-home-care
 
@@ -46,7 +46,7 @@ Placeholder contact details are stored once in `src/config/siteConfig.js`:
 - Resend-ready Vercel serverless form endpoint
 - Per-page titles, descriptions, canonical links and social metadata
 - Organization, Service, FAQ-ready and breadcrumb-friendly structured content
-- Sitemap, robots file, SPA rewrites and immutable media caching
+- Crawlable robots file with site-wide `noindex, follow` (header and meta tag), SPA rewrites and immutable media caching
 - Reduced-motion support, visible focus styles, generous touch targets and senior-friendly type
 
 ## Local development
@@ -104,8 +104,8 @@ Designed and developed as a demonstration by [MSPixelPulse Web Solutions](https:
 ## Website and demo management
 
 - **Live Website:** [https://homecare.mspixelpulse.com](https://homecare.mspixelpulse.com)
-- **Original Vercel URL (fallback):** [https://serenityhomecare.vercel.app](https://serenityhomecare.vercel.app)
+- **Original Vercel URL:** `https://serenityhomecare.vercel.app` (redirects to the live website)
 - **MSPixelPulse Projects:** [MSPixelPulse Projects](https://mspixelpulse.com/projects)
 - **Aurelion Demo Library:** [Private Demo Management — Owner Access Required](https://mahakpatel.com/play/ai?view=demo-library)
 
-The category subdomain is the primary public demo link; the original Vercel address stays available as a fallback. The Aurelion link is an owner-only management interface and does not grant access.
+The category subdomain is the primary public demo link; the original Vercel addresses redirect to it (`vercel.json`). The Aurelion link is an owner-only management interface and does not grant access.

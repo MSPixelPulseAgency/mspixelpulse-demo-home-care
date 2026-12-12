@@ -1,6 +1,7 @@
 import { ArrowRight, Check, HeartHandshake } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import Seo from '../components/Seo'
+import { siteConfig } from '../config/siteConfig'
 import { FaqSection, FinalCTA, PageHero, ServicesGrid } from '../components/sections'
 import { Breadcrumb, Button, CheckList, Picture, SectionHeading } from '../components/ui'
 import { images } from '../data/images'
@@ -26,8 +27,8 @@ export function ServiceDetail() {
     '@graph': [
       { '@type': 'Service', name: service.title, description: service.overview, provider: { '@type': 'Organization', name: 'Serenity Home Care' }, areaServed: 'Dayton, Ohio' },
       { '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://serenityhomecare.vercel.app/' },
-        { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://serenityhomecare.vercel.app/services' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteConfig.siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: `${siteConfig.siteUrl}/services` },
         { '@type': 'ListItem', position: 3, name: service.title },
       ] },
     ],
