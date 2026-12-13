@@ -21,7 +21,7 @@ export default function Footer() {
         <div><Mail aria-hidden="true" /><span><small>Email</small><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></span></div>
         <div><MapPin aria-hidden="true" /><span><small>Service region</small><strong>{siteConfig.serviceAreaLabel}</strong></span></div>
       </div>
-      <div className="container footer-bottom"><p>© {new Date().getFullYear()} {siteConfig.companyName}. Demo content pending client approval.</p><a href="https://mspixelpulse.com" target="_blank" rel="noreferrer">Website by MSPixelPulse Web Solutions</a><button type="button" aria-label="Scroll to top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp aria-hidden="true" /></button></div>
+      <div className="container footer-bottom"><p>© {new Date().getFullYear()} {siteConfig.companyName} is a fictional home-care demo by MSPixelPulse, not a real care provider.</p><a href="https://mspixelpulse.com" target="_blank" rel="noreferrer">Website by MSPixelPulse Web Solutions</a><button type="button" aria-label="Scroll to top" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}><ArrowUp aria-hidden="true" /></button></div>
     </footer>
   )
 }
